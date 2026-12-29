@@ -59,19 +59,7 @@
     "youtube": "",
     "tour360": ""
   },
-  {
-    "titulo": "Casa 234 m² con terreno 1.307 m²",
-    "operacion": "Comprar",
-    "tipo": "Casa",
-    "ubicacion": "Cajicá",
-    "precio": 1300000000,
-    "caracteristicas": ["1.307 m² terreno + 234 m² casa", "3 habitaciones", "1 Baños"],
-    "carpeta": "casa-erika-cajica",
-    "totalFotos": 29,
-    "youtube": "",
-    "tour360": ""
-  },
-  {
+   {
     "titulo": "Casa 300 m² con terreno 900 m²",
     "operacion": "Comprar",
     "tipo": "Casa",
